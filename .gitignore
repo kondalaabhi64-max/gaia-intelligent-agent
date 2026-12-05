@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.key
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+gaia_answers*.json
+gaia_files/
+certificate.pdf
